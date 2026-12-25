@@ -62,3 +62,33 @@ python expense_tracker.py
 
 ### Project File
 [View Expense Tracker](expense_tracker.py)
+
+
+## 03. CSV Data Analyzer
+
+### Description
+A Python application that reads CSV datasets and generates statistical summaries.
+
+### Features
+- Read CSV files
+- Count records
+- Identify column names
+- Calculate total and average
+- Find minimum and maximum values
+- No external libraries required
+
+### Technologies
+- Python
+- CSV Module
+- File Handling
+- Statistical Calculations
+
+### Sample Dataset
+[View Sample CSV](sales_sample.csv)
+
+### Project File
+[View CSV Analyzer](csv_analyzer.py)
+
+### How to Run
+python csv_analyzer.py
+
