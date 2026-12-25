@@ -1,1 +1,41 @@
-# python-projects
+# Python Projects 🐍
+
+A collection of practical Python projects developed to improve programming, problem-solving and automation skills.
+
+## 01. Password Strength Checker
+
+### Description
+A Python program that evaluates password strength based on common security criteria.
+
+### Features
+- Minimum length validation
+- Uppercase detection
+- Lowercase detection
+- Number detection
+- Special character detection
+- Weak, Medium and Strong classification
+
+### Technologies
+- Python
+- Regular Expressions (Regex)
+
+### How to Run
+1. Install Python.
+2. Download `password_checker.py`.
+3. Open Terminal.
+4. Run:
+
+   python password_checker.py
+
+### Sample Output
+Password Strength: Strong
+
+### Project File
+[View Python Code](password_checker.py)
+
+## Future Projects
+- Expense Tracker
+- File Organizer
+- Calculator
+- Data Analysis
+- Automation Scripts
