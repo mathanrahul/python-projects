@@ -39,3 +39,26 @@ Password Strength: Strong
 - Calculator
 - Data Analysis
 - Automation Scripts
+
+
+## 02. Expense Tracker
+
+### Description
+A command-line Python application to manage daily expenses.
+
+### Features
+- Add expenses
+- View expense history
+- Calculate total expenses
+- Validate user input
+
+### Technologies
+- Python
+- Lists and Loops
+- Exception Handling
+
+### Run
+python expense_tracker.py
+
+### Project File
+[View Expense Tracker](expense_tracker.py)
